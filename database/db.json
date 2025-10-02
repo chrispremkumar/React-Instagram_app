@@ -1,0 +1,218 @@
+{
+  "post": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/components/assets/profie_image1.jpg"
+      },
+      "image": "src/components/assets/photo-1533561797500-4fad4750814e.jpg",
+      "caption": "Beautiful sunset #Nature",
+      "Likes": 0,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing Shot ! 🌅"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this Place ?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sarah_moon",
+        "profile_pic": "src/components/assets/profile_image2.jpg"
+      },
+      "image": "src/components/assets/images.jpg",
+      "caption": "Early morning hike 🌄 #Adventure",
+      "Likes": 0,
+      "comments": [
+        {
+          "user": "jake_travels",
+          "comment": "That view is stunning!"
+        },
+        {
+          "user": "emma_lee",
+          "comment": "Where did you go hiking?"
+        }
+      ],
+      "timestamp": "2025-01-05T07:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "laura_arts",
+        "profile_pic": "src/components/assets/profile_image3.jpg"
+      },
+      "image": "src/components/assets/post_imag_3.jpg",
+      "caption": "Art is everywhere 🎨 #Creativity",
+      "Likes": 0,
+      "comments": [
+        {
+          "user": "artist_bob",
+          "comment": "I love this style!"
+        },
+        {
+          "user": "melissa_m",
+          "comment": "Did you make this?"
+        }
+      ],
+      "timestamp": "2025-03-22T18:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "james_snapshots",
+        "profile_pic": "src/components/assets/profile_image4.jpeg"
+      },
+      "image": "src/components/assets/Post_image_4.jpg",
+      "caption": "Chasing sunrise 🌅 #GoldenHour",
+      "Likes": 143,
+      "comments": [
+        {
+          "user": "sunset_lover",
+          "comment": "This view is stunning!"
+        },
+        {
+          "user": "nina_travels",
+          "comment": "Where was this taken?"
+        }
+      ],
+      "timestamp": "2025-07-15T20:10:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "Chris_prem",
+    "profile_pic": "src\\components\\assets\\chris_profile_pic.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "sarah_moon",
+      "profile_pic": "src/components/assets/profile_image2.jpg"
+    },
+    {
+      "id": "102",
+      "username": "laura_arts",
+      "profile_pic": "src/components/assets/profile_image3.jpg"
+    },
+    {
+      "id": "103",
+      "username": "james_snapshots",
+      "profile_pic": "src/components/assets/profile_image4.jpeg"
+    },
+    {
+      "id": "104",
+      "username": "ariana_hardly",
+      "profile_pic": "src/components/assets/sugg_profile_pic1.jpg"
+    },
+    {
+      "id": "105",
+      "username": "Emma_watson",
+      "profile_pic": "src/components/assets/sugg_profile_pic2.jpg"
+    }
+  ],
+  "Story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "/src/components/assets/sugg_profile_pic1.jpg"
+      },
+      "image": "/src/components/assets/story_image1.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sarah_moon",
+        "profile_pic": "/src/components/assets/profile_image2.jpg"
+      },
+      "image": "/src/components/assets/story_image2.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "laura_arts",
+        "profile_pic": "/src/components/assets/profile_image3.jpg"
+      },
+      "image": "/src/components/assets/story_image3.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "james_snapshots",
+        "profile_pic": "/src/components/assets/profile_image4.jpeg"
+      },
+      "image": "/src/components/assets/story_image4.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "Tom_hanks",
+        "profile_pic": "/src/components/assets/profile_image4.jpeg"
+      },
+      "image": "/src/components/assets/story_image4.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 103,
+        "username": "laura_arts",
+        "profile_pic": "/src/components/assets/profile_image3.jpg"
+      },
+      "image": "/src/components/assets/story_image3.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 104,
+        "username": "james_snapshots",
+        "profile_pic": "/src/components/assets/profile_image4.jpeg"
+      },
+      "image": "/src/components/assets/story_image4.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 104,
+        "username": "james_snapshots",
+        "profile_pic": "/src/components/assets/profile_image4.jpeg"
+      },
+      "image": "/src/components/assets/story_image4.avif",
+      "logo": "/src/assets/instagram-logo-text-white.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "105",
+      "username": "Emma_watson",
+      "profile_pic": "src/components/assets/sugg_profile_pic2.jpg"
+    },
+    {
+      "id": "103",
+      "username": "james_snapshots",
+      "profile_pic": "src/components/assets/profile_image4.jpeg"
+    }
+  ]
+}
