@@ -49,7 +49,7 @@ function Profile() {
         {profile ? (
             <div className='profile-box d-flex align-items-center justify-content-center gap-5' >
                
-               <div className='d-flex gap-2 w-25' >
+               <div className='d-flex align-items-center gap-2 w-25' >
                      <img src={profile.profile_pic} alt="profile-pic"/>
                      <h5>{profile.username}</h5>
 
@@ -82,7 +82,7 @@ function Profile() {
                 {
                     followers.map((follower)=>(
                 <div className='follower-box m-3 d-flex w-25' key={follower.id}>
-                    <div className='d-flex  gap-3 '>
+                    <div className='d-flex align-items-center  gap-3 '>
                         <img src={follower.profile_pic} alt="follower_DP"/>
                         <p>{follower.username}</p>
                     </div>
