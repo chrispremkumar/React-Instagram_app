@@ -94,7 +94,7 @@ function Profile() {
             </div>
 
         ):(
-            <div>you don't have followers !</div>
+            <div> you don't have followers !</div>
         )
         }
 
